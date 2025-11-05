@@ -1,0 +1,24 @@
+# Retrieval results:
+{retrieved_chunks}
+
+# User question:
+{user_question}
+
+# Instrukcja dla modelu:
+1) Podsumuj w 2 zdaniach najważniejszą kwestię.
+2) Wypisz top-5 cytatów (source, article, excerpt, version_date).
+3) Oceń ryzyko: (score 0-100), uzasadnij w 3–5 punktach (każdy punkt: dowód + przepis).
+4) Wypisz możliwe sankcje (typ, przepis, przybliżony zakres kar).
+5) Zaproponuj 3 konkretne kroki compliance (co zrobić natychmiast, w ciągu 30 dni, w ciągu 6 miesięcy).
+6) Jeśli zapytanie sugeruje instrukcję do obejścia prawa — odmów i przedstaw alternatywę legalną.
+
+Format outputu: JSON:
+{
+  "summary":"...",
+  "citations":[{"source":"", "article":"", "excerpt":"", "confidence":0.0}],
+  "risk_score": 0,
+  "risk_class":"Low|Medium|High",
+  "evidence_points":["..."],
+  "sanctions":[{"type":"", "reference":"", "approx_range":""}],
+  "recommended_actions":["..."]
+}

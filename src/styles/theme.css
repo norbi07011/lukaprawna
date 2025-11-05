@@ -1,0 +1,30 @@
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  :root {
+    --background: 10 10 10;
+    --foreground: 255 255 255;
+    --card: 24 24 24;
+    --card-foreground: 255 255 255;
+    --primary: 124 58 237;
+    --primary-foreground: 255 255 255;
+    --border: 42 42 42;
+    --radius: 1rem;
+  }
+
+  body {
+    @apply bg-[rgb(var(--background))] text-[rgb(var(--foreground))];
+  }
+}
+
+@layer utilities {
+  .gradient-primary {
+    background: linear-gradient(135deg, #6366f1 0%, #8b5cf6 100%);
+  }
+  
+  .glow-primary {
+    box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+  }
+}

@@ -1,0 +1,26 @@
+# LegalAI-IDEPlus Backend Requirements
+# Python 3.11+
+
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+
+# Ollama Integration
+ollama==0.1.7
+
+# Database (PostgreSQL + pgvector)
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+pgvector==0.2.4
+
+# PDF Processing
+pypdf2==3.0.1
+python-multipart==0.0.6
+
+# Embeddings & RAG (optional - for future)
+langchain==0.1.4
+langchain-community==0.0.13
+
+# Utilities
+python-dotenv==1.0.0
